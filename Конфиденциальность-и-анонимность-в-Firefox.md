@@ -1,5 +1,7 @@
 Tor Browser — единственный способ по-настоящему анонимно просматривать Интернет. Когда вы используете Firefox, мы рекомендуем изменить следующие настройки, чтобы защитить вашу конфиденциальность.
 
+https://chrisx.xyz/blog/yet-another-firefox-hardening-guide
+
 ## Custom Tracking Protection
 <img align="left" src="https://user-images.githubusercontent.com/86190960/170520717-95d115a2-88f1-4e2c-b1d4-b085ede7d465.png" width="30%"></img>
 
